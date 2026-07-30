@@ -1,0 +1,13 @@
+[project]
+name = "rag"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.5.0",
+    "langchain-huggingface>=1.2.2",
+    "ollama>=0.6.2",
+    "qdrant-client>=1.18.0",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=5.6.1",
+]
